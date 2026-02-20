@@ -1,5 +1,7 @@
 #!/bin/bash
 
+#Create this as a file in /etc/kernel/postinst.d "sign-vmware", permissions 755 root:root
+
 KEY_DIR="/etc/vmware/keys"
 PRIV_KEY="$KEY_DIR/vmware25h2.priv"
 DER_KEY="$KEY_DIR/vmware25h2.der"
